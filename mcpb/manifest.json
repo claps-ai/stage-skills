@@ -1,0 +1,85 @@
+{
+  "manifest_version": "0.3",
+  "name": "stage",
+  "display_name": "STAGE",
+  "version": "0.1.134",
+  "description": "Edit video on a Mac by asking: cut silences, caption, title, reframe, clean the sound and check the file. Needs the STAGE app.",
+  "author": {
+    "name": "Claps Artificial Intelligence Inc.",
+    "url": "https://stage.video"
+  },
+  "homepage": "https://stage.video",
+  "documentation": "https://stage.video/docs/",
+  "support": "https://stage.video/support",
+  "icon": "icon.png",
+  "server": {
+    "type": "binary",
+    "entry_point": "server/stage-mcp.sh",
+    "mcp_config": {
+      "command": "/bin/sh",
+      "args": [
+        "${__dirname}/server/stage-mcp.sh"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "facts",
+      "description": "What is in a video, as data: file, words, pauses, frame, shots, faces, loudness, text, pictures, motion and plates"
+    },
+    {
+      "name": "look",
+      "description": "A sheet of frames at the moments asked for, each small and labelled with its time and frame, for an agent to see"
+    },
+    {
+      "name": "check",
+      "description": "Whether a delivery is what was asked and plays right: each expectation measured, and what a careful editor would point at"
+    },
+    {
+      "name": "catalog",
+      "description": "What a scene is written from: the index, any name in it, or the language"
+    },
+    {
+      "name": "edit",
+      "description": "Writes a file from a video, each step a verb's own words without the file"
+    },
+    {
+      "name": "draw",
+      "description": "A scene drawn to a video by STAGE's engine, checked first and read back"
+    },
+    {
+      "name": "verbs",
+      "description": "A verb's full help by name: flags, forms, defaults, examples, what it cannot do"
+    },
+    {
+      "name": "font",
+      "description": "The font, weight, size and tracking the lines written in a video are set in, at a moment or across the film, with the overlay call that writes them the same way; or what STAGE has for a font's name"
+    },
+    {
+      "name": "logo",
+      "description": "A logo in a video's frame recovered as things to edit: its marks as curves, its words in the font stage font names, its name where STAGE's catalog knows it, and a scene stage draw draws, drawn back an"
+    },
+    {
+      "name": "compare",
+      "description": "How like its reference a film is, shot by shot, by rule and with no model: the picture's structure, its colours, the words written and the person's place and size, a verdict a shot (same, same_idea, f"
+    },
+    {
+      "name": "instructions",
+      "description": "The rest of STAGE's instructions, which a client may cut: what every answer holds, how to use the tools, the fast way to edit a reel, and what verbs answer alike, under their names"
+    }
+  ],
+  "keywords": [
+    "video",
+    "captions",
+    "macos"
+  ],
+  "license": "MIT",
+  "privacy_policies": [
+    "https://stage.video/privacy"
+  ],
+  "compatibility": {
+    "platforms": [
+      "darwin"
+    ]
+  }
+}

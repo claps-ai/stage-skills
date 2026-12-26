@@ -1,0 +1,16 @@
+{
+  "name": "stage-video",
+  "description": "STAGE, the video editor for coding agents on the Mac",
+  "owner": {
+    "name": "Claps Artificial Intelligence Inc.",
+    "url": "https://stage.video"
+  },
+  "plugins": [
+    {
+      "name": "stage",
+      "source": "./",
+      "description": "Edit video on a Mac by asking: cut silences, caption, title, reframe, clean the sound and check the file. Needs the STAGE app.",
+      "category": "video"
+    }
+  ]
+}

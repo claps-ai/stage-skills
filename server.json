@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.claps-ai/stage",
+  "title": "STAGE",
+  "description": "Edit video on a Mac: cuts, captions, titles, sound and checks. Needs the STAGE app.",
+  "version": "0.1.134",
+  "websiteUrl": "https://stage.video",
+  "repository": {
+    "url": "https://github.com/claps-ai/stage-skills",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/claps-ai/stage-skills/releases/download/v0.1.134/stage-mcp.mcpb",
+      "fileSha256": "93fc438e3e64a8b3abcfa50c2557fcc158a297a48ee03306ff0a159bda970293",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

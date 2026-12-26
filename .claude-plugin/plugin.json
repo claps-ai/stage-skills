@@ -1,0 +1,25 @@
+{
+  "name": "stage",
+  "displayName": "STAGE",
+  "version": "0.1.134",
+  "description": "Edit video on a Mac by asking: cut silences, caption, title, reframe, clean the sound and check the file. Needs the STAGE app.",
+  "author": {
+    "name": "Claps Artificial Intelligence Inc.",
+    "url": "https://stage.video"
+  },
+  "homepage": "https://stage.video",
+  "repository": "https://github.com/claps-ai/stage-skills",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "video-editing",
+    "captions",
+    "subtitles",
+    "silences",
+    "macos"
+  ],
+  "documentationUrl": "https://stage.video/docs/",
+  "supportUrl": "https://stage.video/support",
+  "privacyPolicyUrl": "https://stage.video/privacy",
+  "termsOfServiceUrl": "https://stage.video/terms"
+}
