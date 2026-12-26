@@ -1,5 +1,5 @@
 {
-  "name": "stage",
+  "name": "stage-video",
   "displayName": "STAGE",
   "version": "0.1.134",
   "description": "Edit video on a Mac by asking: cut silences, caption, title, reframe, clean the sound and check the file. Needs the STAGE app.",

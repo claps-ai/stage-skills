@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "stage",
+      "name": "stage-video",
       "source": "./",
       "description": "Edit video on a Mac by asking: cut silences, caption, title, reframe, clean the sound and check the file. Needs the STAGE app.",
       "category": "video"

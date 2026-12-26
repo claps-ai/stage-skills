@@ -20,7 +20,7 @@ Without Homebrew, open [STAGE.dmg](https://downloads.stage.video/STAGE.dmg), whi
 
 ```
 /plugin marketplace add claps-ai/stage-skills
-/plugin install stage@stage-video
+/plugin install stage-video@stage-video
 ```
 
 In Codex, Cursor and other agents:
